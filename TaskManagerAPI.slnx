@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/Solution Items/">
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="TaskManager.API/TaskManager.API.csproj" />
+  <Project Path="TaskManager.Application/TaskManager.Application.csproj" Id="cbb273f4-81d9-471b-b337-f5e3adb5731a" />
+  <Project Path="TaskManager.Domain/TaskManager.Domain.csproj" Id="57ba67d2-13fe-447e-b751-6efc026d6ddd" />
+  <Project Path="TaskManager.Infrastructure/TaskManager.Infrastructure.csproj" Id="a60bb200-8068-445e-b67b-e516042f4733" />
+  <Project Path="TaskManager.Tests/TaskManager.Tests.csproj" />
+</Solution>
